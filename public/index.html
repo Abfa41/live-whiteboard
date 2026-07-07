@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Live Whiteboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="toolbar">
+
+        <h2>🎨 Live Collaborative Whiteboard</h2>
+
+        <div class="controls">
+
+            <div class="control">
+
+                <label>Color</label>
+
+                <input
+                    type="color"
+                    id="colorPicker"
+                    value="#000000"
+                >
+
+            </div>
+
+            <div class="control">
+
+                <label>Brush Size</label>
+
+                <input
+                    type="range"
+                    id="brushSize"
+                    min="1"
+                    max="25"
+                    value="3"
+                >
+
+            </div>
+
+            <button type="button" id="clearBoard">
+                🗑 Clear Board
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="canvas-container">
+
+        <canvas id="board"></canvas>
+
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
